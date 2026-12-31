@@ -8,9 +8,9 @@ A Japanese anime-style martial arts action game, in early development. This is a
 
 1. Open **[Releases](../../releases/latest)** and download `WanderingBlade-Demo.zip` (about 1 GB).
 2. Unzip it.
-3. Open the `WanderingBlade-Demo` folder and double-click one of these:
-   - **`1 Play Bamboo Ridge.bat`**: the first level, to walk around in. No enemies yet.
-   - **`2 Play Combat Test Room.bat`**: sword fighting against practice enemies.
+3. Open the `WanderingBlade-Demo` folder and double-click **`Play Bamboo Ridge.bat`**.
+
+This is the first level, Bamboo Ridge, to walk around in. There are no enemies yet.
 
 If Windows says "Windows protected your PC", click **More info**, then **Run anyway** (the game isn't signed by a publisher yet).
 If it asks to install Microsoft Visual C++ files, let it.
@@ -23,10 +23,9 @@ It needs a gaming graphics card from the last few years. So far it has only been
 |---|---|---|---|
 | W A S D | Move | Left mouse | Light attack |
 | Mouse | Look | Right mouse | Heavy attack |
-| Left Shift | Sprint | Q | Guard; tap just before a hit to parry |
-| Left Alt | Dash | Middle mouse | Lock on (wheel changes the target) |
-| Space | Jump | R | Drink from the healing gourd |
-| Esc | Pause | H | Show or hide the controls |
+| Left Shift | Sprint | Q | Guard |
+| Left Alt | Dash | H | Show or hide the controls |
+| Space | Jump | Esc | Pause |
 | Alt + F4 | Quit | | |
 
 A gamepad works too.
@@ -37,7 +36,7 @@ Worth finding: the dirt trail that starts beside the rock garden.
 
 ## Good to know
 
-This is work in progress. The player figure is a stand-in, the combat room is a plain test room, and there is no title menu yet.
+This is work in progress. The player figure is a stand-in, and there is no title menu yet.
 
 ## Feedback
 
